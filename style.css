@@ -1,0 +1,74 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 1em;
+    text-align: center;
+}
+
+.controls {
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+}
+
+.controls button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.controls button:hover {
+    background-color: #0056b3;
+}
+
+/* Responsive Grid Layout */
+.card-grid {
+    display: grid;
+    gap: 20px;
+    /* Space between cards */
+    padding: 20px;
+    /* Default: Single column for small screens/mobile */
+    grid-template-columns: 1fr;
+}
+
+/* User Card Styling */
+.user-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.user-card h3 {
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+}
+
+/* Media Query for Responsiveness: Tablets and up */
+@media (min-width: 600px) {
+    .card-grid {
+        /* Two columns for medium screens */
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Media Query for Responsiveness: Desktops and up */
+@media (min-width: 1024px) {
+    .card-grid {
+        /* Three columns for large screens */
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
